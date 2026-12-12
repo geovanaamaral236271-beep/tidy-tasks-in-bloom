@@ -1,14 +1,16 @@
-# Welcome to your Lovable project
+# Tidy Tasks In Bloom
+
+Crie uma aplicação web responsiva de gerenciamento de tarefas. Permita adicionar, concluir, editar e excluir tarefas. Apresente indicadores de tarefas pendentes e concluídas. Utilize React, Tailwind CSS e localStorage. Não utilize banco de dados externo, autenticação ou APIs.
 
 This project was built with [Lovable](https://lovable.dev).
 
 ## Build with Lovable
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/2ee80c00-a796-5750-9107-6cae24af9554).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
 ## Development
 
@@ -20,10 +22,3 @@ cd <repository-name>
 npm i
 npm run dev
 ```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
